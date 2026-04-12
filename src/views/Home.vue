@@ -195,13 +195,13 @@ function addToCart(product: string) {
 
         <div class="grid md:grid-cols-3 gap-6">
           <div
-            v-for="product in featuredProducts"
+            v-for="product in help.products.value.splice(0, 3)"
             :key="product.name"
-            class="card-hover bg-gray-900 rounded-2xl overflow-hidden border transition-all"
-            :class="product.featured ? 'border-amber-400/30' : 'border-white/5 hover:border-amber-400/20'"
+            class="card-hover bg-gray-900 rounded-2xl overflow-hidden border transition-all border-amber-400/30"
+            
           >
             <div class="relative">
-              <div class="h-48 flex items-center justify-center text-6xl" :class="product.bgClass">
+              <div class="h-48 flex items-center justify-center text-6xl" :class="product.bg">
                 {{ product.emoji }}
               </div>
               <span v-if="product.badge" class="absolute top-3 left-3 bg-amber-400 text-gray-900 text-xs font-bold px-2 py-0.5 rounded-full">
@@ -213,12 +213,12 @@ function addToCart(product: string) {
                 {{ product.stock }}
               </span>
               <h3 class="font-syne font-bold text-base mt-2">{{ product.name }}</h3>
-              <p class="text-gray-500 text-xs mt-1">{{ product.desc }}</p>
+              <p class="text-gray-500 text-xs mt-1">{{ product.category }}</p>
               <div class="flex items-center justify-between mt-4">
                 <span class="font-syne text-amber-400 font-extrabold text-lg">{{ product.price }}</span>
                 <button
                   class="bg-amber-400 hover:bg-amber-300 text-gray-900 text-xs font-bold px-4 py-2 rounded-full transition-colors"
-                  @click="addToCart(product.name)"
+                  @click="help.addToCart(product)"
                 >
                   Add to cart
                 </button>

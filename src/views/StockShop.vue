@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed } from "vue";
-import type { AddToCart } from "../types/addToCart";
+// import type { AddToCart } from "../types/addToCart";
 import NavBar from "../components/NavBar.vue";
 import useBasic from "../composables/basic";
 import CartComponent from "../components/CartComponent.vue";
