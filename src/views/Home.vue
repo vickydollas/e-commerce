@@ -44,44 +44,6 @@ const categories = [
   { name: 'Appliances',  emoji: '🏠', count: 210 },
   { name: 'Accessories', emoji: '💍', count: 500 },
 ]
-
-const featuredProducts = [
-  {
-    name: 'Wireless Pro Headphones',
-    desc: 'Noise-cancelling · 40hr battery',
-    price: '$89.99',
-    emoji: '🎧',
-    stock: 'In Stock',
-    stockClass: 'bg-green-400/10 text-green-400',
-    bgClass: 'bg-gradient-to-br from-amber-400/10 to-orange-600/10',
-  },
-  {
-    name: 'Digital Air Fryer 5L',
-    desc: 'Touch control · Rapid heat tech',
-    price: '$64.99',
-    emoji: '🔌',
-    stock: 'In Stock',
-    stockClass: 'bg-green-400/10 text-green-400',
-    bgClass: 'bg-gradient-to-br from-purple-400/10 to-pink-600/10',
-    badge: 'Best Seller',
-    featured: true,
-  },
-  {
-    name: 'Smart Watch Series X',
-    desc: 'Health tracking · AMOLED display',
-    price: '$149.99',
-    emoji: '⌚',
-    stock: 'Low Stock',
-    stockClass: 'bg-yellow-400/10 text-yellow-400',
-    bgClass: 'bg-gradient-to-br from-blue-400/10 to-cyan-600/10',
-  },
-]
-
-function addToCart(product: string) {
-  help.cartCount.value++
-  console.log('Added to cart:', product)
-  // TODO: wire up to your cart store (Pinia, etc.)
-}
 </script>
 <template>
   <div class="bg-gray-950 text-white font-nunito">
