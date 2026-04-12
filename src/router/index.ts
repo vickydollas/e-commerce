@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Home from '../views/Home.vue'
 import StockShop from '../views/StockShop.vue'
+import About from '../views/AboutPage.vue'
 
 const router = createRouter({
   // This uses the browser's history API for clean URLs (e.g., /users instead of /#/users)
@@ -15,6 +16,11 @@ const router = createRouter({
         path: '/shop',
         name: 'shop',
         component: StockShop
+    },
+    {
+      path: '/about',
+      name: 'about',
+      component: About
     }
   ]
 })

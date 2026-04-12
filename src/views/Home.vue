@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import CartComponent from '../components/CartComponent.vue'
 import NavBar from '../components/NavBar.vue'
 import useBasic from '../composables/basic'
 
@@ -88,7 +88,9 @@ function addToCart(product: string) {
 
     <!-- ========== NAVBAR ========== -->
     <NavBar />
-
+    <div v-if="help.isCartOpen.value">
+      <CartComponent />
+    </div>
     <!-- ========== HERO ========== -->
     <section class="hero-bg min-h-screen flex items-center pt-20 overflow-hidden relative">
       <!-- Decorative twinkling stars -->
